@@ -1,0 +1,26 @@
+{
+  "name": "puppeteer-demo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test-snapshots": "jest --config=jest.config.js --detectOpenHandles --forceExit",
+    "test-spanshots_update": "jest --config=jest.config.js --updateSnapshot --detectOpenHandles --forceExit",
+    "test:percy": "percy exec -- jest -i './tests-snapshots/__tests__/percy.test.js'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@percy/puppeteer": "^2.0.2",
+    "expect.js": "^0.3.1",
+    "jest": "^30.2.0",
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4",
+    "prettier": "^3.6.2",
+    "puppeteer": "^24.29.1"
+  },
+  "devDependencies": {
+    "@percy/cli": "^1.31.4"
+  }
+}
